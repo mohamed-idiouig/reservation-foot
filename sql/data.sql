@@ -14,5 +14,3 @@ SELECT 'Terrain Oum Er-Rbia 5v5','Gazon Hybride',10,220.00,'assets/img/terrain3.
 WHERE NOT EXISTS(SELECT 1 FROM terrain WHERE nom='Terrain Oum Er-Rbia 5v5');
 INSERT INTO client(nom,prenom,telephone,email)
 SELECT 'Alami','Youssef','0661123456','youssef.alami@email.ma' WHERE NOT EXISTS(SELECT 1 FROM client WHERE telephone='0661123456');
-INSERT INTO client(nom,prenom,telephone,email)
-SELECT 'Bennani','Karim','0662987654','karim.bennani@email.ma' WHERE NOT EXISTS(SELECT 1 FROM client WHERE telephone='0662987654');
