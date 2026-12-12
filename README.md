@@ -26,7 +26,8 @@ Pour une base déjà existante, lire d'abord `sql/upgrade-existing.sql`. Exécut
 4. Project → Properties → Java Compiler : 17.
 5. Dans Servers, ajouter Apache Tomcat 10.0.x puis Add and Remove pour ajouter le projet.
 6. Démarrer Tomcat. Le WAR/context path est `reservation-foot` : `http://localhost:8080/reservation-foot/`.
-7. Réalisé par : Mohamed Idiouig & Jabit Mhamud
+7. Réalisé par :Jabit Mhamud
+8. Mohamed Idiouig
 
 En ligne de commande : `mvn clean package`, puis déployer `target/reservation-foot.war` dans Tomcat 10.0.x.
 
