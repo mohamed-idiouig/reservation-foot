@@ -26,6 +26,7 @@ Pour une base déjà existante, lire d'abord `sql/upgrade-existing.sql`. Exécut
 4. Project → Properties → Java Compiler : 17.
 5. Dans Servers, ajouter Apache Tomcat 10.0.x puis Add and Remove pour ajouter le projet.
 6. Démarrer Tomcat. Le WAR/context path est `reservation-foot` : `http://localhost:8080/reservation-foot/`.
+7. Réalisé par : Mohamed Idiouig & Jabit Mhamud
 
 En ligne de commande : `mvn clean package`, puis déployer `target/reservation-foot.war` dans Tomcat 10.0.x.
 
@@ -48,4 +49,4 @@ Ouverture tous les jours, 09:00–23:00, créneaux d'une heure (départs 09:00 �
 
 ## Limites et vérifications
 Le projet est généré pour Tomcat 10.0.x et n'emploie que `jakarta.servlet.*`. Une vérification syntaxique Java a été effectuée avec des interfaces de compilation simulées pour les API externes. La compilation Maven réelle, la connexion MySQL et le déploiement Tomcat n’ont pas pu être exécutés ici : Maven, MySQL et Tomcat ne sont pas disponibles dans l’environnement de génération. Exécutez `mvn clean package` dans votre environnement avant le déploiement. Un filtre CSRF vérifie les formulaires POST. En production HTTPS, activer aussi l’attribut `secure` des cookies et conserver l’échappement HTML des données dynamiques.
-Réalisé par : Mohamed Idiouig & Jabit Mhamud
+
